@@ -1,4 +1,4 @@
-=== Word Orb Vocabulary ===
+=== WordOrb Vocabulary ===
 Contributors: lessonoftheday
 Tags: vocabulary, dictionary, education, quiz, language-learning
 Requires at least: 5.8
@@ -41,7 +41,7 @@ Embed rich vocabulary cards, interactive quizzes, and structured 5-phase lessons
 
 1. Upload the `wordorb` folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the 'Plugins' menu in WordPress.
-3. Go to **Settings > Word Orb** and enter your API key.
+3. Go to **Settings > WordOrb** and enter your API key.
 4. Use shortcodes, the widget, or the Gutenberg block in your content.
 
 = Getting an API Key =
@@ -63,7 +63,7 @@ No. The plugin proxies all API calls through your WordPress server via the REST 
 
 = How does caching work? =
 
-API responses are stored as WordPress transients. The default TTL is 1 hour, configurable in Settings > Word Orb. This means each unique word lookup only calls the API once per hour.
+API responses are stored as WordPress transients. The default TTL is 1 hour, configurable in Settings > WordOrb. This means each unique word lookup only calls the API once per hour.
 
 = Can I customize the appearance? =
 
