@@ -8,7 +8,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Embed rich vocabulary cards, interactive quizzes, and structured 5-phase lessons from the Word Orb API. 162K words, 47 languages, 226K lessons.
+Embed rich vocabulary cards, interactive quizzes, and structured 5-phase lessons from the Word Orb API. 162K words, 47 languages.
 
 == Description ==
 
@@ -27,8 +27,8 @@ Embed rich vocabulary cards, interactive quizzes, and structured 5-phase lessons
 = API Coverage =
 
 * **Word Orb** -- 162K words, 47 languages, IPA, etymology, part of speech
-* **Lesson Orb** -- 226K structured lessons, 4 tracks, 3 age groups, 10 archetypes
-* **Quiz Orb** -- 21K interactive assessments, 6 question types
+* **Lesson Orb** -- structured daily lessons, 4 tracks, 3 age groups, 10 teaching styles
+* **Quiz Orb** -- 45,916 assessment items, 6 question types
 
 = Use Cases =
 
